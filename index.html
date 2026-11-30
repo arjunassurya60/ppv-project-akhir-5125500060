@@ -113,6 +113,20 @@
     </div>
 </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+  window.DEMO_KIT = {
+    kunciStorage: ['kalkulator-ipk:v1', 'kalkulatorIpkProfile'],
+    isiContoh() {
+      const contoh = [
+        { id: 101, name: 'Pemrograman Visual', sks: 3, grade: 'A', weight: 4.0, points: 12.0 },
+        { id: 102, name: 'Animasi 2D', sks: 3, grade: 'AB', weight: 3.5, points: 10.5 },
+        { id: 103, name: 'Jaringan Komputer', sks: 2, grade: 'B', weight: 3.0, points: 6.0 }
+      ];
+      localStorage.setItem('kalkulator-ipk:v1', JSON.stringify(contoh));
+    }
+  };
+</script>
+<script src="demo-kit.js"></script>
 <script type="module" src="src/app.js"></script>
 </body>
 </html>
